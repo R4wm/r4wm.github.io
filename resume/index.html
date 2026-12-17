@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Raymond Mintz - Software Engineer. Go, Python, PostgreSQL, billing, authentication, infrastructure, and production systems. Owner of PRISM USA LLC.">
+  <meta name="description" content="Raymond Mintz, senior software engineer in Kokomo, Indiana. Distributed systems, cloud networking, Go, Rust and PostgreSQL. Owner of PRISM USA LLC.">
   <meta name="author" content="Raymond Mintz">
   <title>Resume | Raymond Mintz</title>
   <link rel="canonical" href="https://r4wm.github.io/resume/">
@@ -52,6 +52,7 @@ li { padding-left:2px; margin:0 0 6px; font-size:14px; line-height:1.65; }
   h1 { font-size:34px; }
   .headline { font-size:19px; }
   .job-top { display:block; }
+  .contact { min-width:0; }
   .dates { display:block; margin-top:4px; }
   .skills { grid-template-columns:1fr; gap:1px; }
   dd { margin-bottom:7px; }
@@ -62,24 +63,31 @@ li { padding-left:2px; margin:0 0 6px; font-size:14px; line-height:1.65; }
   .toolbar,.skip { display:none; }
   main { max-width:none; margin:0; padding:0; border:0; box-shadow:none; }
   h1 { font-size:28pt; }
-  .headline { font-size:14pt; margin-bottom:9pt; }
-  .identity { padding-bottom:12pt; }
+  .headline { font-size:12.5pt; margin-bottom:7pt; }
+  .identity { padding-bottom:9pt; }
   .contact { font-size:9pt; }
-  section { margin-top:16pt; }
-  h2 { font-size:9pt; margin-bottom:8pt; }
-  .summary { font-size:10pt; }
+  section { margin-top:11pt; }
+  h2 { font-size:9pt; margin-bottom:5pt; }
+  .summary { font-size:10pt; line-height:1.45; }
+  ul { margin-top:5pt; }
   .skills,.company,.detail { font-size:9pt; }
-  .skills { gap:3pt 8pt; }
-  .job { margin-top:11pt; }
+  .skills { gap:1pt 8pt; grid-template-columns:86pt 1fr; }
+  .job { margin-top:9pt; }
   h3 { font-size:11pt; }
   .dates { font-size:9pt; }
-  li { font-size:9.5pt; line-height:1.4; margin-bottom:2.5pt; }
+  li { font-size:9.2pt; line-height:1.34; margin-bottom:2pt; }
   a { color:inherit; text-decoration:none; }
   h2,h3,.job-top,.company { break-after:avoid; }
   li { break-inside:avoid; }
+  .prior-experience ~ .job { margin-top:13pt; }
   .prior-experience { break-before:page; margin-top:0; }
+  .prior-experience li, .prior-experience ~ .job li { line-height:1.42; margin-bottom:3pt; }
+  .prior-experience .company, .prior-experience ~ .job .company { margin-bottom:7pt; }
   .review { font-size:8pt; margin-top:13pt; padding-top:7pt; }
 }
+.identity { position:relative; } .qr { display:none; } @media print { .qr { display:block; position:absolute; top:0; right:0; margin:0; width:0.82in; text-align:center; } .qr svg { width:0.82in; height:0.82in; display:block; } .qr svg rect, .qr svg path { shape-rendering:crispEdges; } .qr figcaption { font-size:7pt; color:#56636b; margin-top:2pt; } }
+.group { list-style:none; margin:12px 0 4px -20px; font-weight:650; font-size:13.5px; color:var(--accent); }
+@media print { .group { margin:7pt 0 2pt -20px; font-size:9.5pt; } main, body { margin-bottom:0 !important; padding-bottom:0 !important; } main > section:last-child { margin-bottom:0; } }
 </style>
 </head>
 <body>
@@ -93,58 +101,106 @@ li { padding-left:2px; margin:0 0 6px; font-size:14px; line-height:1.65; }
   </nav>
   <main id="resume">
     <header class="identity">
+      <figure class="qr"><svg role="img" aria-label="QR code: r4wm.github.io" width="2.65cm" height="2.65cm" viewBox="0 0 25 25" preserveAspectRatio="none" version="1.1" xmlns="http://www.w3.org/2000/svg">
+	<g id="QRcode">
+		<rect x="0" y="0" width="25" height="25" fill="#ffffff"/>
+		<path style="stroke:#000000" transform="translate(0,0.5)" d="M0,0h1M1,0h1M2,0h1M3,0h1M4,0h1M5,0h1M6,0h1M10,0h1M11,0h1M12,0h1M15,0h1M18,0h1M19,0h1M20,0h1M21,0h1M22,0h1M23,0h1M24,0h1M0,1h1M6,1h1M8,1h1M10,1h1M11,1h1M12,1h1M13,1h1M14,1h1M15,1h1M18,1h1M24,1h1M0,2h1M2,2h1M3,2h1M4,2h1M6,2h1M9,2h1M12,2h1M16,2h1M18,2h1M20,2h1M21,2h1M22,2h1M24,2h1M0,3h1M2,3h1M3,3h1M4,3h1M6,3h1M9,3h1M10,3h1M11,3h1M14,3h1M18,3h1M20,3h1M21,3h1M22,3h1M24,3h1M0,4h1M2,4h1M3,4h1M4,4h1M6,4h1M8,4h1M10,4h1M11,4h1M12,4h1M14,4h1M15,4h1M18,4h1M20,4h1M21,4h1M22,4h1M24,4h1M0,5h1M6,5h1M11,5h1M15,5h1M18,5h1M24,5h1M0,6h1M1,6h1M2,6h1M3,6h1M4,6h1M5,6h1M6,6h1M8,6h1M10,6h1M12,6h1M14,6h1M16,6h1M18,6h1M19,6h1M20,6h1M21,6h1M22,6h1M23,6h1M24,6h1M9,7h1M11,7h1M13,7h1M15,7h1M16,7h1M0,8h1M2,8h1M4,8h1M6,8h1M9,8h1M13,8h1M14,8h1M20,8h1M23,8h1M1,9h1M4,9h1M5,9h1M7,9h1M8,9h1M9,9h1M10,9h1M11,9h1M16,9h1M18,9h1M19,9h1M24,9h1M0,10h1M3,10h1M6,10h1M7,10h1M13,10h1M17,10h1M18,10h1M22,10h1M23,10h1M24,10h1M0,11h1M1,11h1M2,11h1M5,11h1M7,11h1M10,11h1M12,11h1M13,11h1M15,11h1M17,11h1M19,11h1M23,11h1M4,12h1M5,12h1M6,12h1M7,12h1M8,12h1M10,12h1M11,12h1M13,12h1M15,12h1M16,12h1M17,12h1M18,12h1M19,12h1M21,12h1M23,12h1M24,12h1M3,13h1M5,13h1M7,13h1M9,13h1M10,13h1M11,13h1M16,13h1M18,13h1M21,13h1M24,13h1M0,14h1M6,14h1M7,14h1M8,14h1M9,14h1M10,14h1M14,14h1M17,14h1M18,14h1M19,14h1M22,14h1M23,14h1M24,14h1M1,15h1M4,15h1M7,15h1M9,15h1M10,15h1M11,15h1M13,15h1M14,15h1M16,15h1M18,15h1M20,15h1M23,15h1M0,16h1M2,16h1M3,16h1M4,16h1M6,16h1M8,16h1M9,16h1M10,16h1M12,16h1M13,16h1M16,16h1M17,16h1M18,16h1M19,16h1M20,16h1M21,16h1M8,17h1M9,17h1M11,17h1M12,17h1M15,17h1M16,17h1M20,17h1M21,17h1M23,17h1M24,17h1M0,18h1M1,18h1M2,18h1M3,18h1M4,18h1M5,18h1M6,18h1M11,18h1M12,18h1M13,18h1M15,18h1M16,18h1M18,18h1M20,18h1M21,18h1M23,18h1M24,18h1M0,19h1M6,19h1M12,19h1M13,19h1M14,19h1M16,19h1M20,19h1M21,19h1M23,19h1M24,19h1M0,20h1M2,20h1M3,20h1M4,20h1M6,20h1M8,20h1M9,20h1M11,20h1M14,20h1M16,20h1M17,20h1M18,20h1M19,20h1M20,20h1M21,20h1M23,20h1M24,20h1M0,21h1M2,21h1M3,21h1M4,21h1M6,21h1M11,21h1M15,21h1M16,21h1M19,21h1M20,21h1M21,21h1M22,21h1M0,22h1M2,22h1M3,22h1M4,22h1M6,22h1M8,22h1M9,22h1M13,22h1M15,22h1M20,22h1M24,22h1M0,23h1M6,23h1M11,23h1M15,23h1M16,23h1M18,23h1M20,23h1M21,23h1M23,23h1M0,24h1M1,24h1M2,24h1M3,24h1M4,24h1M5,24h1M6,24h1M8,24h1M10,24h1M12,24h1M16,24h1M17,24h1M18,24h1M19,24h1M23,24h1M24,24h1"/>
+	</g>
+</svg>
+<figcaption>r4wm.github.io</figcaption></figure>
       <h1>Raymond Mintz</h1>
-      <p class="headline">Software Engineer</p>
-      <div class="contact"><span>Kokomo, IN</span><a href="tel:+16265131204">+1 626 513 1204</a><a href="mailto:raymondmintz11@gmail.com">raymondmintz11@gmail.com</a></div>
+      <p class="headline">Senior Software Engineer | Distributed Systems &amp; Cloud Infrastructure</p>
+      <div class="contact"><span>Kokomo, IN (Remote)</span><a href="tel:+16265131204">+1 626 513 1204</a><a href="mailto:raymondmintz11@gmail.com">raymondmintz11@gmail.com</a></div>
       <div class="contact"><a href="https://prsmusa.com">prsmusa.com</a><a href="https://r4wm.github.io">r4wm.github.io</a><a href="https://github.com/R4wm">github.com/R4wm</a><a href="https://www.linkedin.com/in/mintzraymond">linkedin.com/in/mintzraymond</a></div>
     </header>
     <section aria-labelledby="summary-heading">
       <h2 id="summary-heading">Summary</h2>
-      <p class="summary">Software engineer who builds and runs production systems end to end: Go and Python services, PostgreSQL, billing and authentication, and the infrastructure underneath them. Owner of PRISM USA LLC. U.S. Army combat veteran.</p>
+      <p class="summary">Software engineer and former engineering manager with 12+ years in software engineering and network operations. Built a Go and Kafka pipeline that processed about 10 million messages per second. Developed cloud networking software from kernel drivers to Rust services. Owner of PRISM USA LLC and U.S. Army combat veteran.</p>
     </section>
     <section aria-labelledby="skills-heading">
       <h2 id="skills-heading">Technical skills</h2>
-      <dl class="skills"><dt>Languages</dt><dd>Go, Python, SQL, TypeScript, JavaScript, Lua, Bash</dd><dt>Backend</dt><dd>REST APIs, Stripe, JWT/JWKS, OAuth/OIDC, background processing, webhooks</dd><dt>Data</dt><dd>PostgreSQL, Redis, Kafka, Elasticsearch/OpenSearch, ClickHouse, MariaDB</dd><dt>Infrastructure</dt><dd>Docker, Kubernetes, nginx, Cloudflare, Linux, Terraform, Salt, GitHub Actions, Control Plane, Triton</dd><dt>Observability</dt><dd>Prometheus, Grafana, VictoriaMetrics, Sentry</dd><dt>Frontend</dt><dd>React, React Native, Vue</dd><dt>AI development</dt><dd>Claude, Codex, Cursor, ChatGPT; LLM, speech-to-text, and text-to-speech APIs</dd></dl>
+      <dl class="skills">
+        <dt>Languages</dt><dd>Go, Rust, Python, C++, SQL, TypeScript, JavaScript, Lua, Bash</dd>
+        <dt>Backend</dt><dd>REST APIs, Stripe, OAuth/OIDC, JWT/JWKS, webhooks, background workers</dd>
+        <dt>Data</dt><dd>PostgreSQL, Redis, Kafka, Elasticsearch, OpenSearch, ClickHouse, FoundationDB</dd>
+        <dt>Infrastructure</dt><dd>Linux, SmartOS/illumos, Docker, Kubernetes, Terraform, Salt, nginx, Cloudflare, GitHub Actions</dd>
+        <dt>Operations</dt><dd>Prometheus, Grafana, Sentry, help desk, incident response, runbooks, backups, disaster recovery</dd>
+        <dt>Applications</dt><dd>React, React Native, Vue, FastAPI, speech recognition, text-to-speech and LLM APIs</dd>
+      </dl>
     </section>
     <section aria-labelledby="experience-heading">
       <h2 id="experience-heading">Professional experience</h2>
       <article class="job">
-      <div class="job-top"><h3>Software Engineer (Contract)</h3><span class="dates">September 2026 - Present</span></div>
-      <p class="company">Sovren Technologies, Inc., through PRISM USA LLC | Parler / PlayTV | Remote / Kokomo, IN</p><div class="job-top" style="margin-top:6px"><h3 style="font-size:15px">Engineering Manager</h3><span class="dates">February 2025 - September 2026</span></div><p class="company">Parler Cloud Technologies LLC</p>
-      <ul><li>Built Go APIs for Stripe Premium subscriptions and creator memberships, including durable checkout state, idempotent payment requests, and webhook recovery.</li><li>Implemented identity-provider token exchange and account linking for Parler and PlayTV, including JWT signature, issuer, and audience validation with JWKS caching.</li><li>Centralized tenant-aware authorization for private accounts across posts, comments, stories, search, and trending.</li><li>Migrated email and SMS workflows from Laravel to Go background workers, with tenant-specific templates and Mailgun/SMTP delivery.</li><li>Reworked a PostgreSQL onboarding migration to avoid updating approximately 15 million account rows while preserving activation behavior.</li><li>Instrumented Go APIs with Prometheus and Sentry to track errors and route latency, distinguishing native Go requests from proxied Laravel traffic.</li><li>Built an audited PostgreSQL command-line tool with read-only credential isolation, transaction controls, query timeouts, and JSON/CSV output.</li><li>Developed shared React and React Native features, including community chat with reconnect recovery and Premium administration tools.</li></ul>
-    </article>
+        <div class="job-top"><h3>Software Engineer (Contract)</h3><span class="dates">September 2026 - Present</span></div>
+        <p class="company">Sovren Technologies, Inc. through PRISM USA LLC | Triton DataCenter | Remote</p>
+        <ul>
+          <li>Built direct public IP support for Triton load balancers. Added an inbound-only port with anti-spoofing checks to the Proteus kernel driver and implemented placement and address binding in Rust.</li>
+          <li>Built and tested SmartOS platform images on physical hosts, checking driver compatibility and verifying that load balancers recovered automatically after reboot.</li>
+          <li>Implemented HTTPS termination for load balancers in operator-managed labs. Encrypted private keys in FoundationDB with AES-256-GCM, limited delivery to the assigned host and added audit logs. Invalid certificates leave the active listener running.</li>
+          <li>Used an existing index to narrow VPC peer searches from the entire fleet to one subnet. Added per-port rate limits and capped the cache for failed lookups.</li>
+          <li>Preserved SSH access after reboots even when the management agent was offline. Tested local and network boot.</li>
+        </ul>
+      </article>
       <article class="job">
-      <div class="job-top"><h3>Owner and Engineer</h3><span class="dates">July 2024 - Present</span></div>
-      <p class="company">PRISM USA LLC | Kokomo, IN | <a href="mailto:raymond@prsmusa.com">raymond@prsmusa.com</a> | <a href="https://prsmusa.com">prsmusa.com</a></p>
-      <ul><li>Built and operate an AI phone receptionist for small businesses that screens and qualifies callers, books call-backs, and transfers live calls (Python, SignalWire, cloud speech and LLM services).</li><li>Designed the call path so calls never depend on the database: settings are cached with an on-disk snapshot and call records go through a local outbox, so a database outage cannot drop a call.</li><li>Built the customer dashboard (React, TypeScript, FastAPI, PostgreSQL) with Google sign-in, role-based access, and an audit trail.</li><li>Run the company&#x27;s services: project management (Kaneo), a Go Bible reader API with OpenSearch full-text search, a help desk, a paste service, and Grafana/VictoriaMetrics monitoring with alerting.</li><li>Migrated every service from an on-premises server and VPS reverse-tunnel edge to a cloud platform behind Cloudflare and a load balancer, with nginx as the single front door and private-network backends; verified zero data loss table by table and kept a tested rollback path, a scripted disaster-recovery rebuild, and nightly backups.</li></ul>
-    </article>
+        <div class="job-top"><h3>Engineering Manager</h3><span class="dates">February 2025 - September 2026</span></div>
+        <p class="company">Parler Cloud Technologies LLC | Parler and PlayTV</p>
+        <ul>
+          <li>Reviewed 200+ pull requests across three backend and mobile repositories for payments, access control and releases.</li>
+          <li>Cut PostgreSQL comment-count query time from 5.2 seconds to 94 ms on production-sized test data by rewriting the query and adding partial indexes.</li>
+          <li>Redesigned an onboarding migration to avoid rewriting approximately 15 million PostgreSQL account rows.</li>
+          <li>Built Go APIs for Stripe subscriptions and creator memberships with idempotent payments and webhook recovery.</li>
+          <li>Implemented identity token exchange and account linking for Parler and PlayTV. Centralized privacy checks across posts, comments, stories and search.</li>
+          <li>Built and maintained a GitHub Actions pipeline on a self-hosted runner to deploy the Go API to Control Plane. Made deployments report failures when integration tests did not run.</li>
+        </ul>
+      </article>
+      <article class="job prior-experience">
+        <div class="job-top"><h3>Owner and Engineer</h3><span class="dates">July 2024 - Present</span></div>
+        <p class="company">PRISM USA LLC | Kokomo, IN | raymond@prsmusa.com | prsmusa.com</p>
+        <ul>
+          <li>Run a veteran-owned technology company serving small businesses. Work directly with customers on network installation, IT support, websites, custom software and phone answering.</li>
+          <li>Built and operate an AI phone receptionist in Python using SignalWire, Twilio and speech APIs. It screens callers, books callbacks and transfers live calls. Cached settings and a local queue for call records let it handle calls during database outages.</li>
+          <li>Built a customer dashboard with React, TypeScript, FastAPI and PostgreSQL, including Google sign-in, role-based access and an audit trail.</li>
+          <li>Built netwatch, a Go monitoring agent and dashboard, to diagnose a customer’s recurring internet outages. Tested packet loss in Linux network namespaces. In a local load test, netwatch processed 16,600 records from 20 simulated sites within 21 seconds.</li>
+          <li>Migrated all company services to Triton Cloud behind Cloudflare and nginx. Verified zero data loss, tested rollback and documented the automated rebuild process in recovery runbooks.</li>
+          <li>Implemented PostgreSQL point-in-time recovery with verified nightly backups and seven-day retention. Pruning obsolete transaction logs reduced server disk usage from 67% to 17%.</li>
+        </ul>
+      </article>
       <article class="job">
-      <div class="job-top"><h3>Software Engineer</h3><span class="dates">March 2016 - December 2024</span></div>
-      <p class="company">Edgecast / Edgio (formerly Verizon Media / Yahoo)</p>
-      <ul><li>Created a distributed Kafka ingestion and enrichment system in Go processing approximately 10 million messages per second.</li><li>Developed customer-facing Go and Python APIs and implemented JWT authentication with an OpenResty/Nginx proxy using Lua.</li><li>Built distributed Elasticsearch and ClickHouse clusters totaling approximately 200 servers to support customer-facing dashboards.</li><li>Improved configuration delivery using Redis for real-time updates and batching to increase throughput.</li><li>Provisioned and managed more than 100 servers with Salt and Kubernetes; implemented monitoring with Prometheus, Grafana, and Slack webhooks.</li></ul>
-    </article>
+        <div class="job-top"><h3>Software Engineer</h3><span class="dates">March 2016 - December 2024</span></div>
+        <p class="company">Edgecast / Edgio (formerly Verizon Media / Yahoo) | Playa Vista, CA</p>
+        <ul>
+          <li>Built a distributed Go and Kafka pipeline that ingested and enriched about 10 million messages per second.</li>
+          <li>Built Elasticsearch and ClickHouse clusters totaling about 200 servers for customer dashboards. Developed Go and Python APIs with JWT authentication in an OpenResty Lua proxy.</li>
+          <li>Worked with the Security Core team on waflz, an open-source C++ web application firewall. Added audit mode, optimized bot processing and fixed a memory leak.</li>
+          <li>Accelerated configuration delivery with Redis. Managed 100+ servers with Salt and Kubernetes and monitored them with Prometheus and Grafana.</li>
+          <li>Presented multi-region load testing with Python and AWS EC2 at SoCal Code Camp in 2016.</li>
+        </ul>
+      </article>
       <article class="job">
-      <div class="job-top"><h3>Network Operations (NOC) Engineer</h3><span class="dates">April 2015 - March 2016</span></div>
-      <p class="company">Verizon Digital Media Services / Edgecast</p>
-      <ul><li>Automated global issue scans and reporting, reducing issue-detection time from one hour to 10 minutes.</li><li>Diagnosed production server and application issues, gathered root-cause evidence, and coordinated escalation to engineering teams.</li></ul>
-    </article>
+        <div class="job-top"><h3>Network Operations (NOC) Engineer</h3><span class="dates">April 2015 - March 2016</span></div>
+        <p class="company">Verizon Digital Media Services / Edgecast | Playa Vista, CA</p>
+        <ul>
+          <li>Cut incident detection time from one hour to 10 minutes by automating network checks across the global fleet.</li>
+        </ul>
+      </article>
       <article class="job">
-      <div class="job-top"><h3>Software Engineer / Network Engineer</h3><span class="dates">March 2014 - December 2014</span></div>
-      <p class="company">STG Logistics</p>
-      <ul><li>Maintained legacy SCO Unix systems and improved network and systems security.</li><li>Built Java reporting applications for weekly customer updates on issues and resolutions.</li></ul>
-    </article>
+        <div class="job-top"><h3>Software Engineer / Network Engineer</h3><span class="dates">March 2014 - December 2014</span></div>
+        <p class="company">STG Logistics | Santa Fe Springs, CA</p>
+        <ul>
+          <li>Maintained SCO Unix systems, hardened network security and developed Java reporting applications.</li>
+        </ul>
+      </article>
     </section>
     <section aria-labelledby="education-heading">
       <h2 id="education-heading">Education</h2>
       <h3>Westwood College (Anaheim)</h3>
-      <p>Bachelor of Science in Information Technology</p>
-      <p class="detail">Major in Computer Network Management | Cum Laude | Alpha Beta Kappa | May 2014</p>
+      <p>B.S. Information Technology, Computer Network Management <span class="detail">| Cum Laude | Alpha Beta Kappa | May 2014</span></p>
     </section>
     <section aria-labelledby="military-heading">
       <h2 id="military-heading">Military service</h2>
-      <h3>U.S. Army National Guard</h3>
-      <p>Sergeant (E-5), Combat Engineer</p>
-      <p class="detail">Combat veteran; Operation Iraqi Freedom deployment, Kuwait/Iraq, 2008-2009.</p>
+      <h3>U.S. Army National Guard (California)</h3>
+      <p>Sergeant (E-5), Combat Engineer (21B) | 2003 - 2011 | Honorable discharge</p>
+      <p class="detail">Deployed to Kosovo (NATO KFOR) and Kuwait/Iraq (Operation Iraqi Freedom, Sep 2008 - Jul 2009). Army Commendation Medal, Army Achievement Medal, Iraq Campaign Medal with campaign star, NATO Medal.</p>
     </section>
   </main>
 </body>

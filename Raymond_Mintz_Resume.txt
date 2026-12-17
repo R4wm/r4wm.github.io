@@ -1,96 +1,112 @@
 RAYMOND MINTZ
-SOFTWARE ENGINEER
-Kokomo, IN | +1 626 513 1204 | raymondmintz11@gmail.com
+SENIOR SOFTWARE ENGINEER | DISTRIBUTED SYSTEMS & CLOUD INFRASTRUCTURE
+Kokomo, IN (Remote) | +1 626 513 1204 | raymondmintz11@gmail.com
 https://prsmusa.com | https://r4wm.github.io | https://github.com/R4wm | https://www.linkedin.com/in/mintzraymond
 
 SUMMARY
-Software engineer who builds and runs production systems end to end: Go and Python services,
-PostgreSQL, billing and authentication, and the infrastructure underneath them. Owner of
-PRISM USA LLC. U.S. Army combat veteran.
+Software engineer and former engineering manager with 12+ years in software engineering and
+network operations. Built a Go and Kafka pipeline that processed about 10 million messages
+per second. Developed cloud networking software from kernel drivers to Rust services. Owner
+of PRISM USA LLC and U.S. Army combat veteran.
 
 TECHNICAL SKILLS
-Languages: Go, Python, SQL, TypeScript, JavaScript, Lua, Bash
-Backend: REST APIs, Stripe, JWT/JWKS, OAuth/OIDC, background processing, webhooks
-Data: PostgreSQL, Redis, Kafka, Elasticsearch/OpenSearch, ClickHouse, MariaDB
-Infrastructure: Docker, Kubernetes, nginx, Cloudflare, Linux, Terraform, Salt, GitHub
-  Actions, Control Plane, Triton
-Observability: Prometheus, Grafana, VictoriaMetrics, Sentry
-Frontend: React, React Native, Vue
-AI development: Claude, Codex, Cursor, ChatGPT; LLM, speech-to-text, and text-to-speech APIs
+Languages: Go, Rust, Python, C++, SQL, TypeScript, JavaScript, Lua, Bash
+Backend: REST APIs, Stripe, OAuth/OIDC, JWT/JWKS, webhooks, background workers
+Data: PostgreSQL, Redis, Kafka, Elasticsearch, OpenSearch, ClickHouse, FoundationDB
+Infrastructure: Linux, SmartOS/illumos, Docker, Kubernetes, Terraform, Salt, nginx,
+Cloudflare, GitHub Actions
+Operations: Prometheus, Grafana, Sentry, help desk, incident response, runbooks, backups,
+disaster recovery
+Applications: React, React Native, Vue, FastAPI, speech recognition, text-to-speech and LLM
+APIs
 
 PROFESSIONAL EXPERIENCE
-
-Software Engineer (Contract) | Sovren Technologies, Inc., through PRISM USA LLC
+Software Engineer (Contract) | Sovren Technologies, Inc. through PRISM USA LLC
 September 2026 - Present
-Parler / PlayTV | Remote / Kokomo, IN
-Engineering Manager | Parler Cloud Technologies LLC | February 2025 - September 2026
-- Built Go APIs for Stripe Premium subscriptions and creator memberships, including durable
-  checkout state, idempotent payment requests, and webhook recovery.
-- Implemented identity-provider token exchange and account linking for Parler and PlayTV,
-  including JWT signature, issuer, and audience validation with JWKS caching.
-- Centralized tenant-aware authorization for private accounts across posts, comments,
-  stories, search, and trending.
-- Migrated email and SMS workflows from Laravel to Go background workers, with tenant-
-  specific templates and Mailgun/SMTP delivery.
-- Reworked a PostgreSQL onboarding migration to avoid updating approximately 15 million
-  account rows while preserving activation behavior.
-- Instrumented Go APIs with Prometheus and Sentry to track errors and route latency,
-  distinguishing native Go requests from proxied Laravel traffic.
-- Built an audited PostgreSQL command-line tool with read-only credential isolation,
-  transaction controls, query timeouts, and JSON/CSV output.
-- Developed shared React and React Native features, including community chat with reconnect
-  recovery and Premium administration tools.
+Triton DataCenter | Remote
+- Built direct public IP support for Triton load balancers. Added an inbound-only port with
+  anti-spoofing checks to the Proteus kernel driver and implemented placement and address
+  binding in Rust.
+- Built and tested SmartOS platform images on physical hosts, checking driver compatibility
+  and verifying that load balancers recovered automatically after reboot.
+- Implemented HTTPS termination for load balancers in operator-managed labs. Encrypted
+  private keys in FoundationDB with AES-256-GCM, limited delivery to the assigned host and
+  added audit logs. Invalid certificates leave the active listener running.
+- Used an existing index to narrow VPC peer searches from the entire fleet to one subnet.
+  Added per-port rate limits and capped the cache for failed lookups.
+- Preserved SSH access after reboots even when the management agent was offline. Tested
+  local and network boot.
+
+Engineering Manager | Parler Cloud Technologies LLC
+February 2025 - September 2026
+Parler and PlayTV
+- Reviewed 200+ pull requests across three backend and mobile repositories for payments,
+  access control and releases.
+- Cut PostgreSQL comment-count query time from 5.2 seconds to 94 ms on production-sized test
+  data by rewriting the query and adding partial indexes.
+- Redesigned an onboarding migration to avoid rewriting approximately 15 million PostgreSQL
+  account rows.
+- Built Go APIs for Stripe subscriptions and creator memberships with idempotent payments
+  and webhook recovery.
+- Implemented identity token exchange and account linking for Parler and PlayTV. Centralized
+  privacy checks across posts, comments, stories and search.
+- Built and maintained a GitHub Actions pipeline on a self-hosted runner to deploy the Go
+  API to Control Plane. Made deployments report failures when integration tests did not run.
 
 Owner and Engineer | PRISM USA LLC
 July 2024 - Present
 Kokomo, IN | raymond@prsmusa.com | prsmusa.com
-- Built and operate an AI phone receptionist for small businesses that screens and qualifies
-  callers, books call-backs, and transfers live calls (Python, SignalWire, cloud speech and
-  LLM services).
-- Designed the call path so calls never depend on the database: settings are cached with an
-  on-disk snapshot and call records go through a local outbox, so a database outage cannot
-  drop a call.
-- Built the customer dashboard (React, TypeScript, FastAPI, PostgreSQL) with Google sign-in,
-  role-based access, and an audit trail.
-- Run the company's services: project management (Kaneo), a Go Bible reader API with
-  OpenSearch full-text search, a help desk, a paste service, and Grafana/VictoriaMetrics
-  monitoring with alerting.
-- Migrated every service from an on-premises server and VPS reverse-tunnel edge to a cloud
-  platform behind Cloudflare and a load balancer, with nginx as the single front door and
-  private-network backends; verified zero data loss table by table and kept a tested
-  rollback path, a scripted disaster-recovery rebuild, and nightly backups.
+- Run a veteran-owned technology company serving small businesses. Work directly with
+  customers on network installation, IT support, websites, custom software and phone
+  answering.
+- Built and operate an AI phone receptionist in Python using SignalWire, Twilio and speech
+  APIs. It screens callers, books callbacks and transfers live calls. Cached settings and a
+  local queue for call records let it handle calls during database outages.
+- Built a customer dashboard with React, TypeScript, FastAPI and PostgreSQL, including
+  Google sign-in, role-based access and an audit trail.
+- Built netwatch, a Go monitoring agent and dashboard, to diagnose a customer's recurring
+  internet outages. Tested packet loss in Linux network namespaces. In a local load test,
+  netwatch processed 16,600 records from 20 simulated sites within 21 seconds.
+- Migrated all company services to Triton Cloud behind Cloudflare and nginx. Verified zero
+  data loss, tested rollback and documented the automated rebuild process in recovery
+  runbooks.
+- Implemented PostgreSQL point-in-time recovery with verified nightly backups and seven-day
+  retention. Pruning obsolete transaction logs reduced server disk usage from 67% to 17%.
 
 Software Engineer | Edgecast / Edgio (formerly Verizon Media / Yahoo)
 March 2016 - December 2024
-- Created a distributed Kafka ingestion and enrichment system in Go processing approximately
-  10 million messages per second.
-- Developed customer-facing Go and Python APIs and implemented JWT authentication with an
-  OpenResty/Nginx proxy using Lua.
-- Built distributed Elasticsearch and ClickHouse clusters totaling approximately 200 servers
-  to support customer-facing dashboards.
-- Improved configuration delivery using Redis for real-time updates and batching to increase
-  throughput.
-- Provisioned and managed more than 100 servers with Salt and Kubernetes; implemented
-  monitoring with Prometheus, Grafana, and Slack webhooks.
+Playa Vista, CA
+- Built a distributed Go and Kafka pipeline that ingested and enriched about 10 million
+  messages per second.
+- Built Elasticsearch and ClickHouse clusters totaling about 200 servers for customer
+  dashboards. Developed Go and Python APIs with JWT authentication in an OpenResty Lua
+  proxy.
+- Worked with the Security Core team on waflz, an open-source C++ web application firewall.
+  Added audit mode, optimized bot processing and fixed a memory leak.
+- Accelerated configuration delivery with Redis. Managed 100+ servers with Salt and
+  Kubernetes and monitored them with Prometheus and Grafana.
+- Presented multi-region load testing with Python and AWS EC2 at SoCal Code Camp in 2016.
 
 Network Operations (NOC) Engineer | Verizon Digital Media Services / Edgecast
 April 2015 - March 2016
-- Automated global issue scans and reporting, reducing issue-detection time from one hour to
-  10 minutes.
-- Diagnosed production server and application issues, gathered root-cause evidence, and
-  coordinated escalation to engineering teams.
+Playa Vista, CA
+- Cut incident detection time from one hour to 10 minutes by automating network checks
+  across the global fleet.
 
 Software Engineer / Network Engineer | STG Logistics
 March 2014 - December 2014
-- Maintained legacy SCO Unix systems and improved network and systems security.
-- Built Java reporting applications for weekly customer updates on issues and resolutions.
+Santa Fe Springs, CA
+- Maintained SCO Unix systems, hardened network security and developed Java reporting
+  applications.
 
 EDUCATION
 Westwood College (Anaheim)
-Bachelor of Science in Information Technology
-Major in Computer Network Management | Cum Laude | Alpha Beta Kappa | May 2014
+B.S. Information Technology, Computer Network Management
+Cum Laude | Alpha Beta Kappa | May 2014
 
 MILITARY SERVICE
-U.S. Army National Guard
-Sergeant (E-5), Combat Engineer
-Combat veteran; Operation Iraqi Freedom deployment, Kuwait/Iraq, 2008-2009.
+U.S. Army National Guard (California)
+Sergeant (E-5), Combat Engineer (21B) | 2003 - 2011 | Honorable discharge
+Deployed to Kosovo (NATO KFOR) and Kuwait/Iraq (Operation Iraqi Freedom, Sep 2008 - Jul
+2009). Army Commendation Medal, Army Achievement Medal, Iraq Campaign Medal with campaign
+star, NATO Medal.
