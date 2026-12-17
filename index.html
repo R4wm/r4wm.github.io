@@ -41,12 +41,12 @@
         <article class="role">
           <span class="dates">Sep 2026 – present</span>
           <h3>Software Engineer (contract), Sovren Technologies</h3>
-          <p>Backend work on the Parler and PlayTV platforms (billing, identity, authorization, background workers) and cloud networking on Triton DataCenter, the open-source cloud platform, in Rust. Before the contract I was Engineering Manager at Parler Cloud Technologies (Feb 2025 – Sep 2026).</p>
+          <p>Cloud networking and load balancers on Triton DataCenter, the open-source cloud platform, in Rust. Through October 2026 the contract also covered backend work on the Parler and PlayTV platforms (billing, identity, authorization, background workers). Before the contract I was Engineering Manager at Parler Cloud Technologies (Feb 2025 – Sep 2026).</p>
         </article>
         <article class="role">
           <span class="dates">Jul 2024 – present</span>
           <h3>Owner and engineer, PRISM USA LLC</h3>
-          <p>I design, ship and operate the company's products and hosting at <a href="https://prsmusa.com">prsmusa.com</a>, starting with an AI phone receptionist for small businesses.</p>
+          <p>A veteran-owned technology services company for small businesses: network installation, IT support, websites, custom software and phone answering. I work with every customer directly, and I design, ship and operate the company's products and hosting at <a href="https://prsmusa.com">prsmusa.com</a>, starting with an AI phone receptionist.</p>
         </article>
       </div>
     </section>
@@ -75,8 +75,16 @@
           <span class="where">Triton DataCenter</span>
           <div class="what">
             <h3>Direct public IPs for load balancers</h3>
-            <p>Designed and shipped it across the whole stack: a new port type in the Proteus kernel networking driver that only accepts inbound traffic, blocks spoofing and shares the host's uplink safely with floating IPs, plus the Rust control-plane work for placement, address binding and safe rollout. Qualified on hardware with SmartOS platform builds and proved old and new hosts can run side by side.</p>
+            <p>Designed and built it across the whole stack: a new port type in the Proteus kernel networking driver that only accepts inbound traffic, blocks spoofing and shares the host's uplink safely with floating IPs, plus the Rust control-plane work for placement, address binding and safe rollout. Qualified on hardware with SmartOS platform builds and proved old and new hosts can run side by side.</p>
             <div class="tags"><span>Rust</span><span>SmartOS / illumos</span><span>Kernel networking</span><span>bhyve</span></div>
+          </div>
+        </li>
+        <li>
+          <span class="where">Triton DataCenter</span>
+          <div class="what">
+            <h3>HTTPS for load balancers</h3>
+            <p>Load balancers that terminate HTTPS, starting with Lab installs and off by default. An operator uploads a certificate once; the private key is sealed at rest (AES-256-GCM) in FoundationDB and released over TLS only to the host running that load balancer, whose agent writes it into the zone. Upload, list and delete go through audited admin endpoints, and the load balancer checks a new certificate before using it, so a bad replacement never takes down the working listener.</p>
+            <div class="tags"><span>Rust</span><span>TLS</span><span>FoundationDB</span><span>Key management</span></div>
           </div>
         </li>
         <li>
@@ -98,8 +106,16 @@
         <li>
           <span class="where">PRISM USA LLC</span>
           <div class="what">
+            <h3>netwatch: proof for "the internet keeps dropping"</h3>
+            <p>Built from one customer's recurring outage reports: an on-site Go agent (signed releases, sandboxed systemd service) records every network interruption, how long it lasted and its likely cause, and reports to a central ingest service and dashboard. Packet loss is tested in Linux network namespaces in CI.</p>
+            <div class="tags"><span>Go</span><span>systemd</span><span>GitHub Actions</span><span>PostgreSQL</span></div>
+          </div>
+        </li>
+        <li>
+          <span class="where">PRISM USA LLC</span>
+          <div class="what">
             <h3><a href="https://prsmusa.com/bible/v2">Bible reader API</a></h3>
-            <p>A Go API and reader with full-text search over the King James Version, built on OpenSearch with synonym handling, Redis and PostgreSQL.</p>
+            <p>A Go API and reader with full-text search over the King James Version, built on OpenSearch with phrase search, Redis and PostgreSQL.</p>
             <div class="tags"><span>Go</span><span>OpenSearch</span><span>Redis</span></div>
           </div>
         </li>
@@ -126,11 +142,12 @@
       <p class="eyebrow">Background</p>
       <h2 id="background">Where I've been</h2>
       <dl class="timeline">
-        <dt>2026 – present</dt><dd>Software Engineer (contract), Sovren Technologies, through PRISM USA LLC: Parler / PlayTV and Triton DataCenter</dd>
+        <dt>2026 – present</dt><dd>Software Engineer (contract), Sovren Technologies, through PRISM USA LLC: Triton DataCenter (and Parler / PlayTV through October 2026)</dd>
         <dt>2025 – 2026</dt><dd>Engineering Manager, Parler Cloud Technologies</dd>
         <dt>2024 – present</dt><dd>Owner and engineer, PRISM USA LLC</dd>
         <dt>2016 – 2024</dt><dd>Software Engineer, Edgecast / Edgio (formerly Verizon Media / Yahoo), including WAF work with the Security Core team</dd>
         <dt>2015 – 2016</dt><dd>Network Operations Engineer, Verizon Digital Media Services / Edgecast</dd>
+        <dt>2014</dt><dd>Software / Network Engineer, STG Logistics</dd>
         <dt>2014</dt><dd>B.S. Information Technology, Westwood College (Anaheim), cum laude</dd>
         <dt>2003 – 2011</dt><dd>U.S. Army National Guard (California), Sergeant (E-5), Combat Engineer. Deployed to Kosovo (NATO KFOR) and to Kuwait/Iraq for Operation Iraqi Freedom (Sep 2008 – Jul 2009). Army Commendation Medal, Army Achievement Medal. Honorable discharge.</dd>
         <dt>Speaking</dt><dd>SoCal Code Camp 2016: multi-region load testing with Python and AWS EC2</dd>
